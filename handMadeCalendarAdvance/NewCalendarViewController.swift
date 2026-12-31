@@ -75,12 +75,12 @@ class NewCalendarViewController: UIViewController {
 
 // MARK: - UICalendarViewDelegate
 
+@available(iOS 16.0, *)
 extension NewCalendarViewController: UICalendarViewDelegate {
 
     // CalendarViewに適用する装飾を決定する
     // 👉 このコードでは祝祭日の部分にオレンジの🏴マークを付与する
     // 参考: https://www.fuwamaki.com/article/353
-    @available(iOS 16.0, *)
     func calendarView(_ calendarView: UICalendarView, decorationFor dateComponents: DateComponents) -> UICalendarView.Decoration? {
         guard let targetYear = dateComponents.year,
               let targetMonth = dateComponents.month,
@@ -117,10 +117,10 @@ extension NewCalendarViewController: UICalendarViewDelegate {
 
 // MARK: - UICalendarSelectionSingleDateDelegate
 
+@available(iOS 16.0, *)
 extension NewCalendarViewController: UICalendarSelectionSingleDateDelegate {
 
     // 日付を選択したタイミングで選択した日付情報を返す
-    @available(iOS 16.0, *)
     func dateSelection(_ selection: UICalendarSelectionSingleDate, didSelectDate dateComponents: DateComponents?) {
         guard let targetDateComponents = dateComponents else {
             return
@@ -134,7 +134,6 @@ extension NewCalendarViewController: UICalendarSelectionSingleDateDelegate {
     }
 
     // 日付を選択可能な状態とするかを設定する
-    @available(iOS 16.0, *)
     func dateSelection(_ selection: UICalendarSelectionSingleDate, canSelectDate dateComponents: DateComponents?) -> Bool {
         return true
     }
