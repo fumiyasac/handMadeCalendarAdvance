@@ -29,26 +29,14 @@ public func judgeJapaneseHoliday(year: Int, month: Int, day: Int) -> Bool {
 
 ### Requirements & Support
 
-+ iOS 14.0 or later
++ iOS 15.0 or later
 + macOS 11.0 or later
 
 ### Installation
 
-We can use this library with CocoaPods, Carthage, Swift Package Manager, Manually.
+We can use this library with Swift Package Manager, Carthage, or Manually.
 
-##### Use CocoaPods
-
-Create Podfile and specify it in your Podfile:
-
-★ Example of Podfile
-
-```
-platform :ios, '14.0'
-use_frameworks!
-target [YOUR PROJECT NAME]' do
-  pod 'CalculateCalendarLogic'
-end
-```
+> **Note:** Starting with v1.0.0, CocoaPods is no longer supported. If you need to use CocoaPods, please use v0.8.1 (the final CocoaPods release). New versions are available via Swift Package Manager only.
 
 ##### Use Carthage
 
@@ -156,25 +144,14 @@ public func judgeJapaneseHoliday(year: Int, month: Int, day: Int) -> Bool {
 
 ### 対応バージョンとサポート
 
-+ iOS 14.0 or later
++ iOS 15.0 or later
 + macOS 11.0 or later
 
 ### 導入方法
 
-このライブラリはCocoaPods・Carthage・Swift Package Manager及び手動での追加に対応しています。
+このライブラリはSwift Package Manager・Carthage及び手動での追加に対応しています。
 
-##### CocoaPodsでの追加
-
-プロジェクト内にPodfileを作成し下記のように記述をして下さい。
-
-★ Podfileの記述例
-
-```
-target '[自分のプロジェクト名]' do
-  use_frameworks!
-  pod 'CalculateCalendarLogic'
-end
-```
+> **お知らせ:** v1.0.0よりCocoaPodsのサポートを終了しました。CocoaPodsをご利用の場合は、CocoaPods最終版であるv0.8.1をご利用下さい。以降のバージョンはSwift Package Managerからのみご利用頂けます。
 
 ##### Carthageでの追加
 

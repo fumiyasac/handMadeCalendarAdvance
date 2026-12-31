@@ -1,7 +1,7 @@
 Pod::Spec.new do |s|
   s.name                  = "CalculateCalendarLogic"
   s.swift_versions        = '5.9'
-  s.version               = "0.8.1"
+  s.version               = "1.0.0"
   s.summary               = "This library CalculateCalendarLogic (sample project name is handMadeCalendarAdvance) can judge a holiday in Japan."
   s.description           = <<-DESC
                           This library 'CalculateCalendarLogic' can judge a holiday in Japan.
@@ -17,7 +17,7 @@ Pod::Spec.new do |s|
   s.source_files          = "CalculateCalendarLogic/*.swift"
   s.exclude_files         = "CalculateCalendarLogic/*.plist"
   s.requires_arc          = true
-  s.ios.deployment_target = '14.0'
+  s.ios.deployment_target = '15.0'
   s.osx.deployment_target = '11.0'
   s.pod_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64'}
   s.user_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64'}
