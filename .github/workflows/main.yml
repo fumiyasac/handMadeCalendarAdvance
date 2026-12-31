@@ -2,21 +2,21 @@ name: CI
 
 on: [push, pull_request]
 
-env:
-  DEVELOPER_DIR: /Applications/Xcode_16.2.app
-
 jobs:
   build:
-    runs-on: macOS-latest
+    runs-on: macos-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v4
+    - name: Show Xcode version
+      run: xcodebuild -version
     - name: Build
       run: swift build -v
 
   test:
-    runs-on: macOS-latest
+    runs-on: macos-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v4
+    - name: Show Xcode version
+      run: xcodebuild -version
     - name: Test
       run: swift test -v
-
